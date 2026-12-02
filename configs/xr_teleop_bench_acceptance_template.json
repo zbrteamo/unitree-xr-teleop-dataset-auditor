@@ -1,0 +1,10 @@
+{
+  "status": "PENDING",
+  "info": {
+    "robot_model": "PENDING",
+    "operation_mode": "PENDING",
+    "motion_mode": true,
+    "fps": 30.0
+  },
+  "data": []
+}
