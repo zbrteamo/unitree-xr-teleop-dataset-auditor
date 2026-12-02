@@ -61,6 +61,10 @@ python3 scripts/audit_xr_teleop_episode.py --episode configs/xr_teleop_bench_acc
 
 - **Get an itemized Unitree G1 EDU / R1 / H2 quote + 1-on-1 SDK2 & teleop data onboarding**: <https://www.lllrobots.com/en/contact.html?source=g1-edu&utm_source=github&utm_medium=repo&utm_campaign=unitree-xr-teleop-dataset-auditor#rfq-form>
 
+- **Full Wave-9 Engineering Guide (`xr_teleoperate` & `televuer` Motion-Mode Data Audit)**: <https://www.lllrobots.com/en/insights/unitree-xr-teleoperate-televuer-motion-mode-data-checklist.html?utm_source=github&utm_medium=repo&utm_campaign=unitree-xr-teleop-dataset-auditor>
+
+- **4-Step Read-Only Episode Audit Checklist Gist**: <https://gist.github.com/zbrteamo/835d6506a9a725094edb07128ad23aac>
+
 - **Launch GUMA Robots Studio Zero-Login 3D Virtual Sandbox**: <https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=repo&utm_campaign=unitree-xr-teleop-dataset-auditor>
 
 - **Explore GUMA Motion Studio (7-Mode Performance Console)**: <https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=repo&utm_campaign=unitree-xr-teleop-dataset-auditor>
