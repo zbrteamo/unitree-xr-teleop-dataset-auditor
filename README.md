@@ -55,7 +55,7 @@ python3 scripts/audit_xr_teleop_episode.py --episode configs/xr_teleop_bench_acc
 
 - **Complete Robot & Software Scope**: **GUMA Robots Studio** targets standardized Unitree G1 EDU fleets (autonomous showroom navigation, 3D mapping, interactive tasks); **GUMA Motion Studio** provides a 7-mode performance console backed by a `140,946`-clip MuJoCo + SONIC v1.1 simulation-screened pool; **GUMA Embodied Brain** supports scoped custom research integration. Unitree H2 / H2-X target full-size bipedal research and static flagship display rather than commercial choreography, and Unitree Go2 / Go2-W factory WebRTC stacks remain excluded from remote SSH fleet automation.
 
-## 5. Releases, GUMA Software Demos & 1-on-1 Onboarding
+## 5. Releases, GUMA Robots Studio Demos & 1-on-1 Onboarding
 
 - **Download Verified `v1.0.0` Release Assets (JSON Fixtures, Checklist & Real Test Output)**: <https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor/releases/tag/v1.0.0>
 
@@ -76,3 +76,11 @@ python3 scripts/audit_xr_teleop_episode.py --episode configs/xr_teleop_bench_acc
 ## 6. License
 
 All Python scripts, unit tests, and JSON configs are licensed under the **MIT License** ([`LICENSE`](LICENSE)). Written documentation (`README.md` and `docs/`) is licensed under **CC BY 4.0** ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). Contains zero credentials, internal hosts, or customer data.
+
+<!-- SANDBOX_3D_DEMO:START -->
+## Interactive 3D Sandbox & 1080P Real-Robot Demos
+
+- **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=unitree-xr-teleop-dataset-auditor) — explore multi-robot navigation, LiDAR point-cloud scenes, and fleet task workflows directly in your browser without creating an account.
+
+- **1080P Real-Robot Footage & Architecture**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-xr-teleop-dataset-auditor) — real-hardware autonomous material handling, showroom navigation, and whole-robot deployment documentation.
+<!-- SANDBOX_3D_DEMO:END -->
