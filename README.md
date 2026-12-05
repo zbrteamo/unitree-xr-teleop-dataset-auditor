@@ -2,6 +2,16 @@
 
 This repository directly provides a zero-dependency, strictly read-only offline Python CLI auditor and `PENDING` bench acceptance templates for **Unitree G1 EDU, R1, and H2** complete-robot XR teleoperation datasets recorded with `xr_teleoperate` and `televuer` in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it ships a fail-closed episode JSON validator verified by **10 passing unit tests** that catches missing `--motion` lower-body/R3 velocity commands (`xr_teleoperate#342`), partial or frozen hand snapshots (`televuer#18/#19`), missing per-frame capture timestamps (`xr_teleoperate#339`), camera-to-state skew (`> 20 ms`), and declared-vs-actual FPS drift before policy training.
 
+<!-- TOP_SANDBOX_3D_CTA:START -->
+## Featured `unitree_lerobot` Lab Guide, 3D Sandbox & 1080P Demos
+
+- **`unitree_lerobot` & H2 / G1 EDU Lab Teleoperation Guide**: [Read the Unitree `unitree_lerobot` & H2 EDU Lab Workflow Guide](https://www.lllrobots.com/en/docs/unitree-lerobot-dex3-revo2-h2-edu-lab-guide.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-xr-teleop-dataset-auditor) — complete-robot `unitree_lerobot`, `xr_teleoperate`, and HDF5/LeRobot dataset capture, replay, and preflight audit architecture.
+
+- **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme_top&utm_campaign=unitree-xr-teleop-dataset-auditor) — test multi-robot LiDAR point-cloud scenes, navigation paths, and fleet workflows directly in your browser with zero account signup.
+
+- **1080P Real-Robot Autonomous & Motion Demos**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-xr-teleop-dataset-auditor) · [Explore GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-xr-teleop-dataset-auditor)
+<!-- TOP_SANDBOX_3D_CTA:END -->
+
 ## 1. Upstream Teleoperation Dataset Pitfalls & Fail-Closed Checks
 
 | Resource | Upstream Issue Covered | What It Verifies (Read-Only, Fail-Closed) | Path |
@@ -57,7 +67,7 @@ python3 scripts/audit_xr_teleop_episode.py --episode configs/xr_teleop_bench_acc
 
 ## 5. Releases, GUMA Robots Studio Demos & 1-on-1 Onboarding
 
-- **Download Verified `v1.0.0` Release Assets (JSON Fixtures, Checklist & Real Test Output)**: <https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor/releases/tag/v1.0.0>
+- **Download Verified `v1.1.0` Release Assets (`unitree_lerobot` & `xr_teleoperate` Offline Preflight Suite, 10/10 Tests)**: <https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor/releases/tag/v1.1.0>
 
 - **Get an itemized Unitree G1 EDU / R1 / H2 quote + 1-on-1 SDK2 & teleop data onboarding**: <https://www.lllrobots.com/en/contact.html?source=g1-edu&utm_source=github&utm_medium=repo&utm_campaign=unitree-xr-teleop-dataset-auditor#rfq-form>
 
