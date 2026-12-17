@@ -1,0 +1,102 @@
+{
+  "synthetic_fixture": true,
+  "status": "VERIFIED_SYNTHETIC",
+  "info": {
+    "robot_model": "Unitree G1 EDU (29-DOF)",
+    "operation_mode": "HIGH_LEVEL_MOTION_TELEOP",
+    "motion_mode": true,
+    "fps": 30.0
+  },
+  "data": [
+    {
+      "idx": 0,
+      "timestamp_ms": 1000.0,
+      "camera_timestamp_ms": 1003.2,
+      "states": {
+        "upper_body": [0.0, 0.15, -0.1, 0.0],
+        "lower_body": [0.0, 0.0, -0.02, 0.05, 0.0, 0.0],
+        "left_hand": [0.1, 0.2, 0.3],
+        "right_hand": [0.2, 0.1, 0.4]
+      },
+      "actions": {
+        "upper_body_cmd": [0.0, 0.15, -0.1, 0.0],
+        "r3_cmd": [0.15, 0.0, 0.0]
+      }
+    },
+    {
+      "idx": 1,
+      "timestamp_ms": 1033.333,
+      "camera_timestamp_ms": 1036.8,
+      "states": {
+        "upper_body": [0.02, 0.16, -0.1, 0.01],
+        "lower_body": [0.0, 0.01, -0.02, 0.05, 0.0, 0.0],
+        "left_hand": [0.11, 0.2, 0.3],
+        "right_hand": [0.21, 0.1, 0.4]
+      },
+      "actions": {
+        "upper_body_cmd": [0.02, 0.16, -0.1, 0.01],
+        "r3_cmd": [0.2, 0.0, 0.02]
+      }
+    },
+    {
+      "idx": 2,
+      "timestamp_ms": 1066.667,
+      "camera_timestamp_ms": 1070.1,
+      "states": {
+        "upper_body": [0.04, 0.17, -0.09, 0.01],
+        "lower_body": [0.0, 0.02, -0.02, 0.05, 0.0, 0.0],
+        "left_hand": [0.12, 0.21, 0.3],
+        "right_hand": [0.22, 0.11, 0.4]
+      },
+      "actions": {
+        "upper_body_cmd": [0.04, 0.17, -0.09, 0.01],
+        "r3_cmd": [0.2, 0.0, 0.02]
+      }
+    },
+    {
+      "idx": 3,
+      "timestamp_ms": 1100.0,
+      "camera_timestamp_ms": 1103.5,
+      "states": {
+        "upper_body": [0.06, 0.18, -0.08, 0.02],
+        "lower_body": [0.0, 0.03, -0.02, 0.05, 0.0, 0.0],
+        "left_hand": [0.13, 0.22, 0.31],
+        "right_hand": [0.23, 0.12, 0.41]
+      },
+      "actions": {
+        "upper_body_cmd": [0.06, 0.18, -0.08, 0.02],
+        "r3_cmd": [0.2, 0.0, 0.0]
+      }
+    },
+    {
+      "idx": 4,
+      "timestamp_ms": 1133.333,
+      "camera_timestamp_ms": 1136.9,
+      "states": {
+        "upper_body": [0.08, 0.19, -0.08, 0.02],
+        "lower_body": [0.0, 0.04, -0.02, 0.05, 0.0, 0.0],
+        "left_hand": [0.14, 0.23, 0.31],
+        "right_hand": [0.24, 0.13, 0.41]
+      },
+      "actions": {
+        "upper_body_cmd": [0.08, 0.19, -0.08, 0.02],
+        "r3_cmd": [0.15, 0.0, 0.0]
+      }
+    },
+    {
+      "idx": 5,
+      "timestamp_ms": 1166.667,
+      "camera_timestamp_ms": 1170.0,
+      "states": {
+        "upper_body": [0.1, 0.2, -0.07, 0.03],
+        "lower_body": [0.0, 0.05, -0.02, 0.05, 0.0, 0.0],
+        "left_hand": [0.15, 0.24, 0.32],
+        "right_hand": [0.25, 0.14, 0.42]
+      },
+      "actions": {
+        "upper_body_cmd": [0.1, 0.2, -0.07, 0.03],
+        "r3_cmd": [0.0, 0.0, 0.0]
+      }
+    }
+  ]
+}
